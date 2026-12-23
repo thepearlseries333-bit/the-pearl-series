@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مراجعة مفردات الصف السادس</title>
+<meta name="claude:search" content="امتحان مراجعة تفاعلي في مفردات اللغة الإنجليزية للصف السادس الابتدائي، الوحدات Galileo وA Disagreement وGrandparents وThe History of Tea. يضم أسئلة اختيار من متعدد، ومطابقة الكلمات بمعانيها بالعربية والإنجليزية، وأربع فقرات بخمسة فراغات تُملأ من قائمة كلمات. تظهر الإجابة فورًا في وضع المراجعة أو بعد التصحيح في وضع الامتحان. English vocabulary quiz, cloze test, Prim 6.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Nunito:wght@500;700&display=swap">
+<style>
+/* Layout: one column exam paper; sticky score bar; unit colour dots tie each question group to its unit */
+:root{--bg:#f2f5fa;--card:#fff;--ink:#162033;--mute:#586479;--line:#d8dfeb;--brand:#2a4bd7;--brand-ink:#fff;--tint:#e8edfc;--ok:#13764a;--okbg:#e1f4ea;--bad:#b8322b;--badbg:#fdebe9;--u1:#2a4bd7;--u2:#0e8a7d;--u3:#c27a00;--u4:#b83b7a;--ar:'Cairo','Segoe UI',Tahoma,sans-serif;--en:'Nunito','Trebuchet MS','Segoe UI',sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1523;--card:#16213a;--ink:#e7ecf8;--mute:#9eacc4;--line:#2a3856;--brand:#7d98ff;--brand-ink:#0b1226;--tint:#1d2b4a;--ok:#5fd69b;--okbg:#12352a;--bad:#ff918a;--badbg:#3a1c1b;--u1:#8ea6ff;--u2:#4fd0c0;--u3:#f0b24a;--u4:#f08ab8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1523;--card:#16213a;--ink:#e7ecf8;--mute:#9eacc4;--line:#2a3856;--brand:#7d98ff;--brand-ink:#0b1226;--tint:#1d2b4a;--ok:#5fd69b;--okbg:#12352a;--bad:#ff918a;--badbg:#3a1c1b;--u1:#8ea6ff;--u2:#4fd0c0;--u3:#f0b24a;--u4:#f08ab8;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ar);font-size:16px;line-height:1.7}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{background:var(--brand);color:var(--brand-ink)}
+header .wrap{padding-block:22px 18px}
+.kick{font-family:var(--en);font-weight:700;opacity:.85;font-size:.9rem;direction:ltr;text-align:right}
+h1{margin:2px 0 4px;font-family:var(--en);font-size:1.9rem;line-height:1.2;direction:ltr;text-align:right}
+header p{margin:0;opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.meta label{display:flex;gap:6px;align-items:center;font-size:.9rem;flex:1 1 200px}
+.meta input{flex:1;min-width:0;font:inherit;padding:5px 10px;border-radius:8px;border:0;background:rgba(255,255,255,.95);color:#162033}
+.bar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding-block:8px}
+.score{font-weight:800;font-variant-numeric:tabular-nums}
+.score small{font-weight:400;color:var(--mute)}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--ink);font:inherit;font-size:.85rem;padding:3px 12px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink)}
+.btn{font:inherit;font-weight:600;font-size:.88rem;border-radius:10px;padding:4px 14px;cursor:pointer;border:1.5px solid var(--brand);background:var(--brand);color:var(--brand-ink)}
+.btn.ghost{background:transparent;color:var(--brand)}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+main{padding-block:18px 60px}
+section{margin-top:26px}
+section>h2{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:space-between;margin:0 0 2px;font-size:1.25rem}
+h2 .en{font-family:var(--en);direction:ltr}
+h2 .mk{font-size:.85rem;font-weight:400;color:var(--mute)}
+.lead{margin:0 0 10px;color:var(--mute);font-size:.95rem}
+.grp{display:flex;align-items:center;gap:8px;margin:18px 0 6px;font-family:var(--en);font-size:1rem;direction:ltr;justify-content:flex-end}
+.grp::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--c)}
+.u1{--c:var(--u1)}.u2{--c:var(--u2)}.u3{--c:var(--u3)}.u4{--c:var(--u4)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:8px}
+.qt{margin:0 0 8px;font-family:var(--en);font-weight:500;font-size:1.1rem;direction:ltr;text-align:left}
+.qt b{color:var(--mute);margin-inline-end:4px}
+.blank{display:inline-block;min-width:4.5em;border-bottom:2px solid var(--mute);vertical-align:baseline}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;direction:ltr}
+.opt{font-family:var(--en);font-weight:700;font-size:1rem;text-align:left;padding:7px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--brand)}
+.opt.sel{border-color:var(--brand);background:var(--tint)}
+.opt.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.opt.bad{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.opt:disabled{cursor:default}
+.fb{font-size:.9rem;min-height:1.2em;margin-top:4px}
+.q.ok .fb,.cz.ok .fb{color:var(--ok)}.q.bad .fb,.cz.bad .fb{color:var(--bad)}
+.row{display:grid;grid-template-columns:minmax(130px,1fr) minmax(150px,1.2fr) auto;gap:6px 12px;align-items:center}
+.row .lab{font-family:var(--en);font-weight:700;font-size:1.05rem;direction:ltr;text-align:left}
+.row .lab.def{font-weight:500;font-size:1rem}
+.row .fb{margin:0}
+select{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:8px;padding:4px 8px;max-width:100%}
+.q.ok select,.cz.ok select{border-color:var(--ok);background:var(--okbg)}
+.q.bad select,.cz.bad select{border-color:var(--bad);background:var(--badbg)}
+.bank{display:flex;flex-wrap:wrap;gap:6px;direction:ltr;margin:0 0 10px;padding:8px 10px;border:1.5px dashed var(--line);border-radius:10px;background:var(--card)}
+.bank span{font-family:var(--en);font-weight:700;padding:1px 12px;border-radius:99px;background:var(--tint)}
+.para{font-family:var(--en);font-weight:500;font-size:1.12rem;line-height:2.3;direction:ltr;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.cz{display:inline-flex;align-items:center;gap:4px;vertical-align:baseline;white-space:nowrap}
+.cz .fb{margin:0;min-height:0;font-size:.82rem;font-family:var(--ar)}
+.cz sup{font-size:.7rem;color:var(--mute)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.final{margin-top:22px;padding:14px 16px;border-radius:14px;background:var(--tint);text-align:center;font-weight:800;font-size:1.15rem}
+details{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+summary{cursor:pointer;font-weight:800}
+.key{font-family:var(--en);direction:ltr;text-align:left;columns:2 240px;column-gap:24px;font-size:.98rem}
+.key h4{margin:10px 0 2px;font-family:var(--ar);break-after:avoid}
+.key p{margin:0;break-inside:avoid}
+@media (max-width:560px){.row{grid-template-columns:1fr auto}.row .lab{grid-column:1/-1}.row select{min-width:0}}
+</style>
+
+<header><div class="wrap">
+<div class="kick">English Skills · Prim. 6 · First Term 2025–2026</div>
+<h1>Vocabulary Review Exam</h1>
+<p>الوحدات من 1 إلى 4: Galileo · A Disagreement · Grandparents · The History of Tea</p>
+<div class="meta"><label for="nm">الاسم<input id="nm" autocomplete="off"></label><label for="cl">الفصل<input id="cl" autocomplete="off"></label></div>
+</div></header>
+
+<div class="bar"><div class="wrap">
+<div class="score" id="score" aria-live="polite">الدرجة 0 / 88 <small>· تم تصحيح 0</small></div>
+<div class="row2" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+<div class="seg" role="group" aria-label="وضع الحل"><button type="button" data-mode="review" aria-pressed="true">مراجعة: إجابة فورية</button><button type="button" data-mode="exam" aria-pressed="false">امتحان: تصحيح بالنهاية</button></div>
+<button type="button" class="btn" id="gAll">تصحيح الكل</button>
+<button type="button" class="btn ghost" id="reset">إعادة</button>
+</div></div></div>
+
+<main class="wrap">
+<section><h2><span>A. Choose the correct answer <span class="mk">(32 درجة)</span></span></h2><p class="lead">اختر الكلمة المناسبة لكل جملة.</p><div id="secA"></div><div class="tools"><button type="button" class="btn ghost" data-grade="A">تصحيح هذا القسم</button></div></section>
+<section><h2><span>B1. Match each word with its Arabic meaning <span class="mk">(20 درجة)</span></span></h2><p class="lead">اختر المعنى العربي الصحيح لكل كلمة.</p><div id="secB1"></div><div class="tools"><button type="button" class="btn ghost" data-grade="B1">تصحيح هذا القسم</button></div></section>
+<section><h2><span>B2. Choose the word that matches the English meaning <span class="mk">(16 درجة)</span></span></h2><p class="lead">اقرأ المعنى الإنجليزي ثم اختر الكلمة التي تناسبه.</p><div id="secB2"></div><div class="tools"><button type="button" class="btn ghost" data-grade="B2">تصحيح هذا القسم</button></div></section>
+<section><h2><span>C. Complete each paragraph with words from the box <span class="mk">(20 درجة)</span></span></h2><p class="lead">في كل فقرة خمسة فراغات. اختر لكل فراغ كلمة من القائمة التي فوق الفقرة.</p><div id="secC"></div><div class="tools"><button type="button" class="btn ghost" data-grade="C">تصحيح هذا القسم</button></div></section>
+<div class="final" id="final" hidden></div>
+<details id="keyBox"><summary>ورقة الإجابات النموذجية</summary><div class="key" id="key"></div></details>
+</main>
+
+<script>
+const MCQ=[
+{u:'Unit 1 · Galileo',c:'u1',items:[
+{q:'A person who studies stars and planets is an ____ .',o:['astronomer','follower','contributor','researcher']},
+{q:'The moon looks round like a ball. It is ____ .',o:['spherical','smooth','valuable','thorough']},
+{q:'The synonym of "clue" is ____ .',o:['evidence','observation','supervision','revolution']},
+{q:'The opposite of "smooth" is ____ .',o:['rough','precious','careful','main']},
+{q:'The doctor made a ____ check and examined the patient carefully.',o:['thorough','rough','openly','smooth']},
+{q:'A very important change in the way people do things is a ____ .',o:['revolution','majority','clue','tool']},
+{q:'The planets ____ around the sun.',o:['revolve','recover','publish','appreciate']},
+{q:'The ____ of the students passed the exam, so only a few failed.',o:['majority','scholar','revolution','clue']}]},
+{u:'Unit 2 · A Disagreement',c:'u2',items:[
+{q:'I am very ____ at you. It means I am angry with you.',o:['mad','happy','proud','critical']},
+{q:'The synonym of "entire" is ____ .',o:['whole','small','upset','mad']},
+{q:'I have worked a lot this week, so I want to take time ____ .',o:['off','in','up','at']},
+{q:'You must wear ____ clothes to the interview. They should be suitable.',o:['appropriate','entire','mad','upset']},
+{q:'A chance to do something important and special is an ____ .',o:['opportunity','issue','attitude','excuse']},
+{q:'The government is trying to solve the serious ____ of pollution.',o:['issue','opportunity','vacation','company']},
+{q:'Doctors must act fast in a ____ situation.',o:['critical','silly','funny','tidy']},
+{q:'To "give someone space" means to give him the personal ____ he needs.',o:['freedom','money','food','medicine']}]},
+{u:'Unit 3 · Grandparents',c:'u3',items:[
+{q:'A small meal between main meals is a ____ .',o:['snack','dessert','mansion','creek']},
+{q:'A large impressive house is a ____ .',o:['mansion','patch','creek','sight']},
+{q:'The bus was ____ with people. There was no empty seat.',o:['crammed','bumpy','dusty','sweet']},
+{q:'We eat ____ at the end of the meal.',o:['dessert','desert','dirt','laughter']},
+{q:'The sound of laughing is ____ .',o:['laughter','splash','tickle','sight']},
+{q:'The children ____ in the creek and water went everywhere.',o:['splashed','tickled','crammed','greeted']},
+{q:'The synonym of "crammed" is ____ .',o:['packed','empty','light','salty']},
+{q:'The opposite of "sweet" is ____ .',o:['salty','tasty','cosy','near']}]},
+{u:'Unit 4 · The History of Tea',c:'u4',items:[
+{q:'The problem is very ____ . It has many different parts and is difficult to understand.',o:['complex','rare','vital','popular']},
+{q:'The story of how people found tea is very interesting and attractive. It is ____ .',o:['fascinating','complex','wealthy','rare']},
+{q:'Eid al-Fitr is a religious ____ .',o:['ceremony','production','population','government']},
+{q:'We need to ____ our children in our family discussions.',o:['involve','increase','mention','spread']},
+{q:'The synonym of "wealthy" is ____ .',o:['rich','poor','rare','vital']},
+{q:'The opposite of "earliest" is ____ .',o:['latest','first','oldest','rare']},
+{q:'A person who buys and sells goods is a ____ .',o:['merchant','emperor','government','population']},
+{q:'Water is ____ for life. We cannot live without it.',o:['vital','rare','complex','wealthy']}]}
+];
+const B1=[['astronomer','عالم فلك'],['spherical','كروي'],['revolution','ثورة'],['clue','دليل'],['valuable','ثمين'],
+['appropriate','مناسب'],['entire','كامل'],['attitude','موقف / سلوك'],['forgive','يسامح'],['quit','يستقيل / يترك'],
+['mansion','قصر'],['dessert','حلوى (تحلية)'],['crammed','مزدحم'],['laughter','ضحك'],['snack','وجبة خفيفة'],
+['complex','معقد'],['fascinating','مذهل / رائع'],['rare','نادر'],['merchant','تاجر'],['emperor','إمبراطور']];
+const B1U=['u1','u1','u1','u1','u1','u2','u2','u2','u2','u2','u3','u3','u3','u3','u3','u4','u4','u4','u4','u4'];
+const B2=[['the act of watching someone or something carefully for a period of time','observation'],['detailed and careful','thorough'],['someone who supports and admires a person or an idea','follower'],['having a surface that is regular and has no holes or rough areas','smooth'],
+['very angry or annoyed','mad'],['the chance to do something important and special','opportunity'],['a very important and serious situation','critical'],['an important topic or a problem','issue'],
+['a small piece of land used for growing vegetables and fruit','patch'],['any substance that makes something dirty, such as dust or mud','dirt'],['a small river or stream','creek'],['to touch a person lightly to make him laugh','tickle'],
+['the first or the oldest','earliest'],['the number of all the people who live in a country','population'],['the group of people who are responsible for controlling a country','government'],['the process of making or growing goods to be sold','production']];
+const B2U=['u1','u1','u1','u1','u2','u2','u2','u2','u3','u3','u3','u3','u4','u4','u4','u4'];
+const C=[
+{u:'Unit 1 · Galileo',c:'u1',t:'Galileo was a famous Italian {1} who studied physics and the stars. A Dutch eyeglass maker made the first telescope, and Galileo heard about this {2} tool for observation. Then he made his own telescope. Through careful {3}, he found that the planets {4} around the sun. Many people became his {5}, but others did not agree with him.',a:['scholar','valuable','observation','revolve','followers']},
+{u:'Unit 2 · A Disagreement',c:'u2',t:'Karim is working crazy hours on a new project. He is dead tired, and his wife is {1} at him because he is never at home. For her, this is the main {2} between them. His boss gave him a great {3} to lead the team, and Karim loves his job. But he knows he must take time {4} to be with his family. This weekend he wants to give them his {5} attention.',a:['mad','issue','opportunity','off','entire']},
+{u:'Unit 3 · Grandparents',c:'u3',t:'I love spending the weekend at my grandparents\u2019 house in the country. We pack some {1} for the long trip, so we can eat in the car. The road near their house is made of {2}, and it is very {3}. After lunch, my grandmother serves a sweet {4}. Their house is always full of {5} when my grandpa tickles us.',a:['snacks','dirt','bumpy','dessert','laughter']},
+{u:'Unit 4 · The History of Tea',c:'u4',t:'The history of tea is a fascinating story. The {1} tea drinkers lived in China thousands of years ago. At that time tea plants were {2}, so only rich people could buy them. Religious men used tea in religious {3}. Later, Portuguese {4} discovered the delights of tea and took it to Europe, and soon it became very {5} all over the world.',a:['earliest','rare','ceremonies','merchants','popular']}
+];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let reg=[],mode='review';
+const sels=(id,opts,correct,sec,cls)=>{reg.push({id,type:'sel',correct,sec});return `<select aria-label="الإجابة"><option value="">اختر</option>${opts.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('')}</select>`};
+function build(){
+ reg=[];let n=0,h='';
+ MCQ.forEach(g=>{h+=`<h3 class="grp ${g.c}">${g.u}</h3>`;
+  g.items.forEach(it=>{const id=reg.length,opts=shuf(it.o.map((t,i)=>({t,c:i===0})));reg.push({id,type:'mcq',opts,sec:'A',correct:it.o[0]});n++;
+   h+=`<div class="q" data-id="${id}"><p class="qt"><b>${n}.</b>${esc(it.q).replace('____','<span class="blank"></span>')}</p><div class="opts">${opts.map((o,i)=>`<button type="button" class="opt" data-i="${i}">${esc(o.t)}</button>`).join('')}</div><div class="fb"></div></div>`})});
+ $('#secA').innerHTML=h;
+ const ar=shuf(B1.map(x=>x[1]));h='';
+ B1.forEach((x,i)=>{const id=reg.length;h+=`<div class="q row ${B1U[i]}" data-id="${id}"><span class="lab">${i+1}. ${x[0]}</span>${sels(id,ar,x[1],'B1')}<span class="fb"></span></div>`});
+ $('#secB1').innerHTML=h;
+ const wd=shuf(B2.map(x=>x[1]));h='';
+ B2.forEach((x,i)=>{const id=reg.length;h+=`<div class="q row" data-id="${id}"><span class="lab def">${i+1}. ${esc(x[0])}</span>${sels(id,wd,x[1],'B2')}<span class="fb"></span></div>`});
+ $('#secB2').innerHTML=h;
+ h='';
+ C.forEach(p=>{const bank=shuf(p.a);
+  const text=esc(p.t).replace(/\{(\d)\}/g,(m,k)=>{const id=reg.length;return `<span class="cz" data-id="${id}"><sup>${k}</sup>${sels(id,bank,p.a[k-1],'C')}<span class="fb"></span></span>`});
+  h+=`<h3 class="grp ${p.c}">${p.u}</h3><div class="bank" aria-label="قائمة الكلمات">${bank.map(w=>`<span>${esc(w)}</span>`).join('')}</div><div class="para">${text}</div>`});
+ $('#secC').innerHTML=h;
+ let k='';
+ k+='<h4>A</h4>';let q=0;MCQ.forEach(g=>g.items.forEach(it=>{q++;k+=`<p>${q}. ${it.o[0]}</p>`}));
+ k+='<h4>B1</h4>'+B1.map((x,i)=>`<p>${i+1}. ${x[0]} = <span dir="rtl">${x[1]}</span></p>`).join('');
+ k+='<h4>B2</h4>'+B2.map((x,i)=>`<p>${i+1}. ${x[1]}</p>`).join('');
+ k+='<h4>C</h4>'+C.map(p=>`<p><b>${p.u}:</b> ${p.a.map((w,i)=>`(${i+1}) ${w}`).join(' · ')}</p>`).join('');
+ $('#key').innerHTML=k;$('#final').hidden=true;upd()}
+function node(id){return document.querySelector(`[data-id="${id}"]`)}
+function grade(id,lock){
+ const r=reg[id],el=node(id),fb=el.querySelector('.fb');
+ r.graded=true;
+ if(r.type==='mcq'){r.ok=r.choice!=null&&r.opts[r.choice].c;
+  el.querySelectorAll('.opt').forEach((b,i)=>{b.disabled=true;b.classList.toggle('ok',r.opts[i].c);b.classList.toggle('bad',i===r.choice&&!r.opts[i].c)});
+  el.classList.toggle('ok',r.ok);el.classList.toggle('bad',!r.ok);
+  fb.textContent=r.ok?'✓ إجابة صحيحة':(r.choice==null?'لم تُجب. ':'✗ ')+'الإجابة الصحيحة: '+r.correct}
+ else{const s=el.querySelector('select');r.ok=s.value===r.correct;el.classList.toggle('ok',r.ok);el.classList.toggle('bad',!r.ok);
+  fb.textContent=r.ok?'✓':'الصحيح: '+r.correct;if(lock)s.disabled=true}
+ upd()}
+function upd(){
+ const t=reg.length,g=reg.filter(r=>r.graded),c=g.filter(r=>r.ok).length;
+ $('#score').innerHTML=`الدرجة ${c} / ${t} <small>· تم تصحيح ${g.length}</small>`;
+ const f=$('#final');
+ if(g.length===t){const p=Math.round(c/t*100);f.hidden=false;f.textContent=`النتيجة النهائية: ${c} من ${t} (${p}%) · `+(p>=90?'ممتاز':p>=75?'جيد جدًا':p>=50?'جيد، راجع الأخطاء':'راجع الكلمات وحاول مرة أخرى')}else f.hidden=true}
+document.addEventListener('click',e=>{
+ const o=e.target.closest('.opt');
+ if(o){const w=o.closest('[data-id]'),r=reg[w.dataset.id];if(r.graded)return;r.choice=+o.dataset.i;
+  w.querySelectorAll('.opt').forEach(b=>b.classList.toggle('sel',b===o));if(mode==='review')grade(r.id,true);return}
+ const m=e.target.closest('[data-mode]');
+ if(m){mode=m.dataset.mode;document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b===m));return}
+ const g=e.target.closest('[data-grade]');
+ if(g){reg.filter(r=>r.sec===g.dataset.grade).forEach(r=>grade(r.id,true));return}
+ if(e.target.id==='gAll'){reg.forEach(r=>grade(r.id,true));return}
+ if(e.target.id==='reset'){build();window.scrollTo(0,0)}
+});
+document.addEventListener('change',e=>{
+ const s=e.target.closest('select');if(!s)return;const w=s.closest('[data-id]');if(!w)return;
+ if(mode==='review'&&s.value)grade(+w.dataset.id,false)});
+build();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
